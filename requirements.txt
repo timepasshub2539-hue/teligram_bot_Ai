@@ -1,0 +1,24 @@
+# ============================================================
+#  AI Agent Telegram Bot — Dependencies
+# ============================================================
+
+# Telegram Bot
+python-telegram-bot==21.6
+
+# HTTP Requests
+requests==2.32.3
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Web Search Providers
+duckduckgo-search==6.2.13
+
+# PDF Generation (optional but recommended)
+fpdf2==2.7.9
+
+# Scheduler
+APScheduler==3.10.4
+
+# Type hints compatibility (Python 3.10)
+typing-extensions==4.12.2
